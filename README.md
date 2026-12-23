@@ -20,6 +20,10 @@ After you click the `Deploy` button above, you'll want to have standalone copy o
 
 ### Local Development
 
+This repo is a pnpm workspace. The app lives in `apps/chat`; its `.env` and local `.wrangler` data live there too.
+
+From the repo root, run `pnpm install` once, then `pnpm dev`, `pnpm build`, `pnpm lint`, `pnpm test` or `pnpm run deploy`. Run every other command in this README from `apps/chat`.
+
 ## How it works
 
 Out of the box, using [`Wrangler`](https://developers.cloudflare.com/workers/wrangler/) will automatically create local bindings for you to connect to the remote services and it can even create a local mock of the services you're using with Cloudflare.
@@ -90,7 +94,7 @@ By default logs are not enabled for your API, we've made this decision because i
 
 This template includes a custom console-based logger compatible with Cloudflare Workers. Payload's default logger uses `pino-pretty`, which relies on Node.js APIs not available in Workers and would cause `fs.write is not implemented` errors.
 
-The custom logger in `payload.config.ts`:
+The custom logger in `apps/chat/src/payload.config.ts`:
 
 - Routes logs through `console.*` methods which Workers handles correctly
 - Outputs JSON-formatted logs for Cloudflare observability
