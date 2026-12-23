@@ -1,0 +1,6 @@
+@import '@ui-sdk/core/layer.css';
+@import '@repo/tailwind/styles.css';
+@import '@ui-sdk/core/web.css' layer(components);
+
+/* Tailwind only scans the app that builds this file, so point it at these components too. */
+@source './src';

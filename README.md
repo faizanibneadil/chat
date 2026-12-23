@@ -20,7 +20,7 @@ After you click the `Deploy` button above, you'll want to have standalone copy o
 
 ### Local Development
 
-This repo is a pnpm workspace. The app lives in `apps/chat`; its `.env` and local `.wrangler` data live there too.
+This repo is a pnpm workspace. The app lives in `apps/chat`; its `.env` and local `.wrangler` data live there too. Reusable components live in `packages/ui` and the shared Tailwind CSS setup in `packages/tailwind`.
 
 From the repo root, run `pnpm install` once, then `pnpm dev`, `pnpm build`, `pnpm lint`, `pnpm test` or `pnpm run deploy`. Run every other command in this README from `apps/chat`.
 
