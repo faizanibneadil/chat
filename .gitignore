@@ -10,14 +10,14 @@
 !/.idea/runConfigurations
 
 # testing
-/coverage
+/apps/*/coverage
 
 # next.js
-/.next/
-/out/
+/apps/*/.next/
+/apps/*/out/
 
 # production
-/build
+/apps/*/build
 
 # misc
 .DS_Store
@@ -40,14 +40,14 @@ next-env.d.ts
 
 .env
 
-/media
+/apps/*/media
 
 # Playwright
 node_modules/
-/test-results/
-/playwright-report/
-/blob-report/
-/playwright/.cache/
+/apps/*/test-results/
+/apps/*/playwright-report/
+/apps/*/blob-report/
+/apps/*/playwright/.cache/
 
 # OpenNext
 .open-next
